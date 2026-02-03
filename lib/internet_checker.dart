@@ -1,0 +1,3 @@
+class InternetChecker {
+  InternetChecker._();
+}
